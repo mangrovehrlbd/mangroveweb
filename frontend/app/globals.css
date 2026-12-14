@@ -1902,6 +1902,7 @@ a {
 
 .project-image {
   position: relative;
+  min-width: 0;
   min-height: 280px;
   aspect-ratio: 1.5;
   overflow: hidden;
@@ -2891,5 +2892,24 @@ a {
     grid-column: 1;
     grid-row: auto;
     margin-top: 8px;
+  }
+}
+
+@media (max-width: 650px) {
+  .project-image {
+    width: 100%;
+    min-height: 0;
+  }
+
+  .combo-pricing__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .combo-pricing__card {
+    min-width: 0;
+  }
+
+  .combo-pricing__total strong {
+    font-size: 24px;
   }
 }
