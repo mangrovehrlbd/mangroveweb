@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import ScrollReveal from "./components/scroll-reveal";
 import SiteFooter from "./site-footer";
 import SiteHeader from "./site-header";
 import "./globals.css";
@@ -41,6 +42,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang="en">
       {/* Browser extensions can inject body attributes before hydration. */}
       <body suppressHydrationWarning>
+        <ScrollReveal />
         <SiteHeader />
         {children}
         <SiteFooter />
