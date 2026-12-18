@@ -11,6 +11,9 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
+  const officeAddress = officeContact.address.join(", ");
+  const mapQuery = encodeURIComponent(officeAddress);
+
   return (
     <main>
       <PageHero
@@ -49,6 +52,22 @@ export default function ContactPage() {
                   <span key={line}>{line}</span>
                 ))}
               </address>
+              <div className="contact-office__map">
+                <iframe
+                  title="Map showing Mangrove Hotel & Resort corporate office"
+                  src={`https://maps.google.com/maps?q=${mapQuery}&output=embed`}
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                />
+              </div>
+              <a
+                className="text-link"
+                href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Get directions <span aria-hidden="true">↗</span>
+              </a>
               <a className="contact-office__phone" href={officeContact.phoneHref}>
                 {officeContact.phone}
               </a>
