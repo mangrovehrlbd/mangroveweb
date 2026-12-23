@@ -265,7 +265,6 @@ export default function Home() {
                 submission service yet.
               </p>
               <div className="contact__promise">
-                <span className="contact__mark">M</span>
                 <span>Mangrove Hotel & Resort Ltd.</span>
               </div>
             </div>

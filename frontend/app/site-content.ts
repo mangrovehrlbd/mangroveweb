@@ -201,3 +201,8 @@ export const theDeckGallery = [
     title: "Architectural view",
   },
 ];
+
+export const whatsappContact = {
+  number: "8801988444555",
+  message: "Hello, I would like to know more about Mangrove Hotel & Resort projects.",
+};

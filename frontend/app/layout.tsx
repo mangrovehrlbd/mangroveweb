@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import ScrollReveal from "./components/scroll-reveal";
+import WhatsAppButton from "./components/whatsapp-button";
 import SiteFooter from "./site-footer";
 import SiteHeader from "./site-header";
 import "./globals.css";
@@ -46,6 +47,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteHeader />
         {children}
         <SiteFooter />
+        <WhatsAppButton />
       </body>
     </html>
   );
